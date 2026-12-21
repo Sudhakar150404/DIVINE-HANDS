@@ -13,11 +13,10 @@
 @media(max-width:900px){.header{padding:0 5%}.nav{gap:18px}.hero-content{margin-left:8%}.section{padding-left:7%;padding-right:7%}.about-section{gap:7%}.focus-grid{grid-template-columns:repeat(2,1fr)}.donate-content{padding:60px 9%}.contact-section{gap:7%}}
 @media(max-width:650px){.topline{padding:0 5%;font-size:8px}.topline-right{display:none}.header{height:72px}.mobile-toggle{display:block}.nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--cream);padding:20px 6% 25px;box-shadow:0 15px 20px #102f2812;align-items:stretch;gap:0;flex-direction:column}.nav-open{display:flex}.nav>a{padding:14px 0;border-bottom:1px solid var(--line)}.nav-donate{margin-top:15px;justify-content:center}.hero{height:auto;min-height:640px}.hero-image{background-position:58% center}.hero-shade{background:linear-gradient(90deg,rgba(11,35,29,.88),rgba(15,43,34,.48))}.hero-content{margin:0;padding:80px 7% 60px}.hero h1{font-size:58px}.hero-content>p{font-size:13px}.hero-note{margin-top:55px}.hero-stamp{width:80px;height:80px;right:6%;bottom:5%;font-size:7px}.intro-strip{padding:25px 7%;gap:12px}.intro-label{display:none}.intro-strip p{font-size:19px}.round-arrow{flex:0 0 38px;width:38px;height:38px}.section{padding:75px 7%}.about-section{grid-template-columns:1fr;gap:55px}.about-photo-wrap img{height:360px}.photo-caption{right:-8px;font-size:9px;padding:13px}.about-copy h2,.section-heading h2,.contact-intro h2{font-size:46px}.section-heading{display:block;margin-bottom:30px}.section-heading>p{margin-top:18px}.focus-grid{grid-template-columns:1fr 1fr;gap:9px}.focus-card{padding:20px 15px;min-height:210px}.focus-card h3{font-size:17px}.focus-card p{font-size:11px}.gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:210px;gap:9px}.gallery-overlay{padding:14px}.gallery-overlay strong{font-size:17px}.gallery-open{right:12px;bottom:12px;width:29px;height:29px}.filters{gap:6px}.filter{font-size:10px;padding:9px 12px}.quote-band{padding:60px 15px}.donate-section{grid-template-columns:1fr}.donate-image{min-height:270px}.donate-content{padding:55px 7% 60px}.donate-content h2{font-size:49px}.contact-section{grid-template-columns:1fr;gap:45px}.contact-form{padding:28px 22px}.footer{padding:35px 7% 0}.footer-main{flex-wrap:wrap;gap:25px}.footer-main>p{order:3;width:100%;margin:0}.footer-bottom{gap:10px;flex-direction:column}.gallery-modal>img{height:42vh}}
 @media(max-width:380px){.focus-grid{grid-template-columns:1fr}.gallery-grid{grid-auto-rows:180px}.hero h1{font-size:51px}.hero-actions{gap:16px}.button{padding:15px 17px}}
-/* Divine Hand Foundation logo sizing */
 .brand-mark {
-  width: 45px !important;
-  height: 45px !important;
-  min-width: 45px;
+  width: 60px !important;
+  height: 60px !important;
+  min-width: 60px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -27,8 +26,8 @@
 }
 
 .brand-mark img {
-  width: 45px !important;
-  height: 45px !important;
+  width: 60px !important;
+  height: 60px !important;
   object-fit: contain;
   border-radius: 50%;
   display: block;
