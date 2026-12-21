@@ -42,9 +42,14 @@ function App() {
       <div className="topline"><span>Small acts. Lasting change.</span><span className="topline-right"><MapPin size={13}/> Serving communities with compassion</span></div>
       <header className="header">
         <a className="brand" href="#home" onClick={closeMenu} aria-label="Divine Hand Foundation home">
-          <span className="brand-mark"><HandHeart size={25}/></span>
-          <span className="brand-copy"><strong>DIVINE HAND</strong><small>FOUNDATION</small></span>
-        </a>
+  <span className="brand-mark">
+    <img src="/logo.jpg" alt="Divine Hand Foundation" />
+  </span>
+  <span className="brand-copy">
+    <strong>DIVINE HAND</strong>
+    <small>FOUNDATION</small>
+  </span>
+</a>
         <button className="mobile-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">{menuOpen ? <X/> : <Menu/>}</button>
         <nav className={menuOpen ? 'nav nav-open' : 'nav'}>
           <a href="#home" onClick={closeMenu}>Home</a>
